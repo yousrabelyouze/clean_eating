@@ -1,0 +1,26 @@
+{
+  "name": "the-clean-eating-cookbook-landing-page",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Clean Eating Cookbook landing page - HTML, CSS, JavaScript, and Tailwind",
+  "scripts": {
+    "start": "npx live-server --port=3000 --open=index.html",
+    "dev": "npx live-server --port=3000 --open=index.html",
+    "build": "echo 'Static site - no build needed'",
+    "preview": "npx live-server --port=3000 --open=index.html"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  },
+  "keywords": [
+    "clean-eating",
+    "cookbook",
+    "landing-page",
+    "html",
+    "css",
+    "javascript",
+    "tailwind"
+  ],
+  "author": "Yousra B",
+  "license": "MIT"
+}
